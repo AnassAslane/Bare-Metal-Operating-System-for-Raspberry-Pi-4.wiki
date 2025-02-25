@@ -81,8 +81,10 @@ Compile and link your code to create a binary image that the Raspberry Pi can ex
 2)Organize your code into modules (e.g., UART, framebuffer, network stack).
 3)Create a linker script to correctly map the binary in memory.
 4)Generate an image file (e.g., kernel.img) that the Pi’s bootloader can load.
-###Framebuffer Setup
-####Purpose:
+
+### Framebuffer Setup
+
+#### Purpose:
 The framebuffer provides a memory buffer that represents the screen’s pixels. Initializing it is critical for drawing graphics or simple text output.
 #### Key Steps:
 1)Initialize the VideoCore (or equivalent) hardware.
