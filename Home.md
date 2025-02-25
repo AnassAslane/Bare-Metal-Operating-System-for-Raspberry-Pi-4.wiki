@@ -30,5 +30,26 @@ Building a lightweight networking stack and web server.
 ### Final:
 Integration and testing of the complete system.
 ## Table of Contents
- [Introduction](##Intoduction)
-##Introduction
+ [1.Introduction](##Intoduction)
+ [2.Hardware and Development Environment](##Hardware and Development Environment)
+[3.Project Roadmap and Components](##Project Roadmap and Components)
+[4.Conclusion](##Conclusion)
+## Introduction
+When you power on a modern computer, an operating system such as Windows, macOS, or Linux takes control of the hardware. These systems hide much of the low-level complexity from developers. In contrast, bare metal programming requires you to handle everything—from hardware initialization to complex task scheduling—directly on the device.
+
+For this project, we use the Raspberry Pi 4 Model B, powered by a 1.5 GHz 64-bit quad-core Arm Cortex-A72 processor. The goal is to create a minimal yet functional OS that demonstrates the inner workings of system bootstrapping, device communication, and even network services—all without relying on an underlying OS.
+## Hardware and Development Environment
+### Hardware Prerequisites
+    1)Raspberry Pi 4 with a dedicated power supply and HDMI cable.
+    2)Micro-SD Card for booting.
+    3)Monitor/TV connected via HDMI.
+    4)Development Machine (Windows/Mac/Linux) with the ability to write to micro-SD cards (via an adapter or USB SD card reader).
+### Software Tools
+    1)Cross Compiler for ARM (e.g., GCC for ARM).
+    2)Debugger/Serial Console to view UART outputs.
+    3)Make/CMake for building the OS image.
+## Project Roadmap and Components
+
+
+
+
