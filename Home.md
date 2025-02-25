@@ -30,5 +30,5 @@ Building a lightweight networking stack and web server.
 ### Final:
 Integration and testing of the complete system.
 ## Table of Contents
-### 1 Introduction [Jump to My Section](##Intoduction)
+ [Introduction](##Intoduction)
 ##Introduction
