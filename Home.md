@@ -31,9 +31,13 @@ Building a lightweight networking stack and web server.
 Integration and testing of the complete system.
 ## Table of Contents
 [1.Introduction](#Intoduction)
+
 [2.Hardware and Development Environment](#Hardware-and-Development-Environment)
+
 [3.Project Roadmap and Components](#Project-Roadmap-and-Components)
+
 [4.Conclusion](#Conclusion)
+
 ## Introduction
 When you power on a modern computer, an operating system such as Windows, macOS, or Linux takes control of the hardware. These systems hide much of the low-level complexity from developers. In contrast, bare metal programming requires you to handle everything—from hardware initialization to complex task scheduling—directly on the device.
 
