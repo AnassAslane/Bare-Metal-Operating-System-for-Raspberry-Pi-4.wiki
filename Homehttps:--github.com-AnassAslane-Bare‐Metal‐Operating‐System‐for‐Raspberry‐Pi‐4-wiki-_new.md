@@ -56,10 +56,10 @@ For this project, we use the Raspberry Pi 4 Model B, powered by a 1.5 GHz 64-bit
 ### Bootstrapping the OS
 #### Purpose:
 Bootstrapping is the process of initializing the hardware and setting up the environment so that your OS can run.
-#### Key Tasks:
-   1)Write a minimal bootloader that configures the CPU, memory, and essential peripherals.
-   2)Set up the initial stack and program counter.
-   3)Load the main OS image from the micro-SD card into memory.
+### Software Tools
+    1)Cross Compiler for ARM (e.g., GCC for ARM).
+    2)Debugger/Serial Console to view UART outputs.
+    3)Make/CMake for building the OS image.
 #### Diagram: Boot Process Flow
 <pre>
 [Power On]
