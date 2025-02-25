@@ -81,15 +81,28 @@ Compile and link your code to create a binary image that the Raspberry Pi can ex
     2)Organize your code into modules (e.g., UART, framebuffer, network stack).
     3)Create a linker script to correctly map the binary in memory.
     4)Generate an image file (e.g., kernel.img) that the Pi’s bootloader can load.
+### UART Initialization
+#### Purpose:
+UART (Universal Asynchronous Receiver/Transmitter) provides serial communication, which is invaluable for debugging during early boot stages.
+#### Tasks:
+   1)Configure UART registers to set the correct baud rate.
+   2)Write basic routines to send and receive characters.
+   3)Use UART to output debugging messages during boot.
+#### Diagram: UART Communication Flow
+<pre>
++------------+       TX        +-----------------+
+| Raspberry  |  ------------>  | Serial Terminal |
+| Pi 4 Board |                | (Debugger/PC)   |
++------------+                +-----------------+
+</pre>
 ### Framebuffer Setup
 
 #### Purpose:
 The framebuffer provides a memory buffer that represents the screen’s pixels. Initializing it is critical for drawing graphics or simple text output.
 #### Key Steps:
-
-   1)Initialize the VideoCore (or equivalent) hardware.
-   2)Set the display mode (resolution, color depth).
-   3)Create functions to draw pixels, lines, and basic shapes.
+    1)Initialize the VideoCore (or equivalent) hardware.
+    2)Set the display mode (resolution, color depth).
+    3)Create functions to draw pixels, lines, and basic shapes.
 
 #### Diagram: Framebuffer Layout
 
