@@ -53,6 +53,8 @@ For this project, we use the Raspberry Pi 4 Model B, powered by a 1.5 GHz 64-bit
     2)Debugger/Serial Console to view UART outputs.
     3)Make/CMake for building the OS image.
 ## Project Roadmap and Components
+### Bootstrapping the OS
+#### Purpose:
 
 
 
