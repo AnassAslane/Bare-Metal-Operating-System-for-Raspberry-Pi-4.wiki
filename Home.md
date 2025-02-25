@@ -61,9 +61,18 @@ Bootstrapping is the process of initializing the hardware and setting up the env
    2)Set up the initial stack and program counter.
    3)Load the main OS image from the micro-SD card into memory.
 #### Diagram: Boot Process Flow
-flowchart TD;
-    U[RPi4 UART] -->|TX| S[Serial Terminal];
-    S -->|RX| U;
+<pre>
+[Power On]
+    │
+    ▼
+[Bootloader]
+    │  ← Initialize CPU & peripherals
+    ▼
+[Load OS Image]
+    │
+    ▼
+[Jump to OS Main]
+</pre>
 
 
 
