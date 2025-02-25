@@ -76,13 +76,10 @@ Bootstrapping is the process of initializing the hardware and setting up the env
 ### Building the OS Image
 #### Purpose:
 Compile and link your code to create a binary image that the Raspberry Pi can execute.
-#### Key Steps:
-
-   1)Set up a cross-compilation environment.
-   2)Organize your code into modules (e.g., UART, framebuffer, network stack).
-   3)Create a linker script to correctly map the binary in memory.
-   4)Generate an image file (e.g., kernel.img) that the Pi’s bootloader can load.
-
+#### Key Tasks:
+   1)Write a minimal bootloader that configures the CPU, memory, and essential peripherals.
+   2)Set up the initial stack and program counter.
+   3)Load the main OS image from the micro-SD card into memory.
 ### Framebuffer Setup
 
 #### Purpose:
@@ -94,6 +91,7 @@ The framebuffer provides a memory buffer that represents the screen’s pixels. 
    3)Create functions to draw pixels, lines, and basic shapes.
 
 #### Diagram: Framebuffer Layout
+
 <pre>
 +-----------------------+
 | Framebuffer Memory    |
