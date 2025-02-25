@@ -9,11 +9,23 @@ Setting up a cross-compilation toolchain and compiling your OS.
 Serial communication for debugging.
 ### Framebuffer:
  Initializing the video hardware to display output.
-### UART:
-Serial communication for debugging.
-### UART:
-Serial communication for debugging.
-### UART:
-Serial communication for debugging.
-### UART:
-Serial communication for debugging.
+### Breakout:
+Modularizing the project as features “break out” into separate components.
+### Bluetooth:
+Enabling basic Bluetooth communication.
+### Sound:
+Setting up audio output capabilities.
+### Breakout – Bluetooth Low Energy:
+Expanding support to BLE devices.
+### SPI/Ethernet:
+Adding networking support via SPI-based Ethernet adapters.
+### Multicore Breakout – Symmetric:
+Implementing symmetric multiprocessing across the Pi’s cores.
+### Multiprocessing: 
+Expanding scheduling and context switching for parallel tasks.
+### Interrupts:
+Handling hardware interrupts efficiently.
+### TCP/IP/Webserver: 
+Building a lightweight networking stack and web server.
+### Final:
+Integration and testing of the complete system.
