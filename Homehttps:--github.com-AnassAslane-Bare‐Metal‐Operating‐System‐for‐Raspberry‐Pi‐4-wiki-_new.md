@@ -32,31 +32,31 @@ Integration and testing of the complete system.
 ## Table of Contents
 [1.Introduction](#Intoduction)
 
-[Bootstrapping the OS](##Bootstrapping-the-OS)
+[-Bootstrapping the OS](##Bootstrapping-the-OS)
 
-[Building the OS Image](##Building-the-OS-Image)
+[-Building the OS Image](##Building-the-OS-Image)
 
-[UART Initialization](##UART-Initialization)
+[-UART Initialization](##UART-Initialization)
 
-[Framebuffer Setup](##Framebuffer-Setup)
+[-Framebuffer Setup](##Framebuffer-Setup)
 
-[Breakout: Modular Design](##Breakout:-Modular-Design)
+[-Breakout: Modular Design](##Breakout:Modular-Design)
 
-[Bluetooth Integration](##Bluetooth-Integration)
+[-Bluetooth Integration](##Bluetooth-Integration)
 
-[Sound Output](##Sound-Output)
+[-Sound Output](##Sound-Output)
 
-[Expanding to Bluetooth Low Energy](Expanding-to-Bluetooth-Low-Energy)
+[-Expanding to Bluetooth Low Energy](Expanding-to-Bluetooth-Low-Energy)
 
-[PI/Ethernet Networking](#SPI/Ethernet-Networking)
+[-PI/Ethernet Networking](#SPI/Ethernet-Networking)
 
-[Multicore & Multiprocessing](#Multicore-&-Multiprocessing)
+[-Multicore & Multiprocessing](#Multicore-&-Multiprocessing)
 
-[Interrupt Handling](#Interrupt-Handling)
+[-Interrupt Handling](#Interrupt-Handling)
 
-[TCP/IP and Webserver](#TCP/IP-and-Webserver)
+[-TCP/IP and Webserver](#TCP/IP-and-Webserver)
 
-[Final Integration](#Final-Integration)
+[-Final Integration](#Final-Integration)
 
 [2.Hardware and Development Environment](#Hardware-and-Development-Environment)
 
