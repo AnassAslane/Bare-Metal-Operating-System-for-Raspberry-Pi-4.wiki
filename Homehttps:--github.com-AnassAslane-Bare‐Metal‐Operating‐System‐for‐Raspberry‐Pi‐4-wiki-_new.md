@@ -158,4 +158,29 @@ Integrate networking by interfacing with an SPI-based Ethernet adapter, enabling
 | (Bare Metal OS)  |                        | (SPI Interface)     |
 +------------------+                        +---------------------+
 </pre>
-
+### Multicore & Multiprocessing
+#### Purpose:
+Utilize the quad-core processor of the Raspberry Pi 4 by implementing symmetric multiprocessing (SMP) and basic task scheduling.
+#### Key Steps:
+    1) Initialize all CPU cores during boot.
+    2) Design a scheduler to distribute tasks across cores.
+    3) Implement inter-core communication mechanisms (e.g., shared memory, message passing).
+#### Diagram: Multicore Synchronization
+<pre>
+       +---------+      +---------+
+       | Core 0  |      | Core 1  |
+       +----+----+      +----+----+
+            │                │
+            │  Shared Memory │
+            └─────►◄───────┘
+       +---------+      +---------+
+       | Core 2  |      | Core 3  |
+       +---------+      +---------+
+</pre>
+### Interrupt Handling
+#### Purpose:
+Efficiently respond to external events (e.g., keyboard input, timer events, network packets) by handling hardware interrupts.
+#### Key Tasks:
+1) Set up the interrupt vector table.
+2) Write interrupt service routines (ISRs) for various hardware events.
+3) Ensure that ISRs are fast and that the system can resume normal operation quickly.
