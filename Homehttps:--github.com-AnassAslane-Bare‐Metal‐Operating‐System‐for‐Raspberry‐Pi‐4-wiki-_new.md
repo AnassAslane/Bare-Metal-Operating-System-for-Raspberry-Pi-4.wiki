@@ -181,6 +181,57 @@ Utilize the quad-core processor of the Raspberry Pi 4 by implementing symmetric 
 #### Purpose:
 Efficiently respond to external events (e.g., keyboard input, timer events, network packets) by handling hardware interrupts.
 #### Key Tasks:
-1) Set up the interrupt vector table.
-2) Write interrupt service routines (ISRs) for various hardware events.
-3) Ensure that ISRs are fast and that the system can resume normal operation quickly.
+   1) Set up the interrupt vector table.
+   2) Write interrupt service routines (ISRs) for various hardware events.
+   3) Ensure that ISRs are fast and that the system can resume normal operation quickly.
+#### Diagram: Basic Interrupt Flow
+<pre>
+[Hardware Event]
+       │
+       ▼
+[Interrupt Controller] → [ISR Dispatch]
+       │
+       ▼
+[Handle Interrupt] → [Resume Task]
+</pre>
+### TCP/IP and Webserver
+#### Purpose:
+Implement a minimal TCP/IP stack and web server to demonstrate network communication and server-side capabilities on bare metal.
+#### Key Steps:
+   1) Build a basic TCP/IP stack that can handle packet routing, address resolution, and basic socket operations.
+   2) Implement a simple web server that can serve static pages or respond to HTTP requests.
+   3) Test connectivity by accessing the web server from another device on the same network.
+#### Diagram: Network Stack Overview
+<pre> 
+[Application: Web Server]
+         │
+         ▼
+[TCP/IP Stack]
+         │
+         ▼
+[Ethernet Driver]  <-- SPI Interface --> [Ethernet Adapter]
+         │
+         ▼
+[Network (LAN/Internet)]
+</pre>
+### Final Integration
+#### Purpose:
+Combine all the modules into a single cohesive operating system and perform comprehensive testing.
+#### Key Tasks
+   1) Merge code from UART, framebuffer, Bluetooth, networking, and multiprocessing modules.
+   2) Refine system calls, scheduling, and memory management.
+   3) Run integration tests to ensure that all components work seamlessly together.
+   4) Document the final system architecture and usage guidelines.
+#### Diagram: Overall OS Architecture
+<pre>
+       ┌──────────────────────────────┐
+       │       Bare Metal OS          │
+       │  ┌───────────────┐  ┌───────┐ │
+       │  │   Kernel      │  │Drivers│ │
+       │  └───────────────┘  └───────┘ │
+       │       |    |    |           │
+       │  [UART] [FB] [Bluetooth] ...  │
+       └──────────────────────────────┘
+</pre>
+### Conclusion
+Building a bare metal operating system for the Raspberry Pi 4 is a challenging but highly rewarding project. By starting with bootstrapping and fundamental hardware communication (UART), then gradually adding graphical output (framebuffer), connectivity (Bluetooth, SPI/Ethernet), and multitasking features (multiprocessing, interrupts), you gain deep insights into how operating systems function from the ground up. The final TCP/IP stack and web server tie everything together, demonstrating that even a bare metal OS can provide modern network services.
