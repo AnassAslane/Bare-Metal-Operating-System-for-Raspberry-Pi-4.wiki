@@ -137,6 +137,25 @@ Introduce audio capabilities to play sounds or music from the OS.
    1) Initialize the audio subsystem.
    2) Configure digital-to-analog converters (DAC) or PWM channels to generate sound.
    3) Develop routines to handle simple audio output, such as beeps or synthesized tones.
-
-
+### Expanding to Bluetooth Low Energy (BLE)
+#### Purpose:
+Extend the Bluetooth module to support BLE—a protocol optimized for low power, short-range communication.
+#### Key Tasks:
+    1) Update your Bluetooth initialization code to recognize BLE devices.
+    2) Implement BLE-specific protocols and services.
+    3) Test using BLE peripherals (e.g., heart rate monitors, beacons).
+### SPI/Ethernet Networking
+#### Purpose:
+Integrate networking by interfacing with an SPI-based Ethernet adapter, enabling Internet connectivity.
+#### Key Steps:
+   1) Set up the SPI interface to communicate with the Ethernet hardware.
+   2) Develop low-level drivers to send and receive packets.
+   3) Validate the link by testing simple network protocols (e.g., ICMP ping).
+#### Diagram: SPI to Ethernet Interface
+<pre>
++------------------+        SPI Bus         +---------------------+
+| Raspberry Pi 4   |  <-------------------> | Ethernet Adapter    |
+| (Bare Metal OS)  |                        | (SPI Interface)     |
++------------------+                        +---------------------+
+</pre>
 
