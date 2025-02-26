@@ -116,8 +116,27 @@ The framebuffer provides a memory buffer that represents the screen’s pixels. 
 |  │   │   │   │        |
 +-----------------------+
 </pre>
-
-
+### Breakout: Modular Design
+#### Purpose:
+As the OS grows in complexity, break out individual features into modular components. This separation of concerns makes testing and debugging easier.
+#### Key Strategies:
+   1) Divide code into separate modules (e.g., device drivers, kernel services).
+   2) Use clear interfaces to allow modules to communicate without tight coupling.
+   3) Establish a robust build system that can recompile individual modules.
+### Bluetooth Integration
+#### Purpose:
+Add support for classic Bluetooth to allow the OS to communicate with Bluetooth-enabled devices.
+#### Key Tasks:
+    1) Initialize the Bluetooth hardware and configure its registers.
+    2) Implement basic Bluetooth protocols for pairing and data transfer.
+    3) Test connectivity using a Bluetooth terminal on a paired device.
+### Sound Output
+#### Purpose:
+Introduce audio capabilities to play sounds or music from the OS.
+#### Key Tasks:
+   1) Initialize the audio subsystem.
+   2) Configure digital-to-analog converters (DAC) or PWM channels to generate sound.
+   3) Develop routines to handle simple audio output, such as beeps or synthesized tones.
 
 
 
