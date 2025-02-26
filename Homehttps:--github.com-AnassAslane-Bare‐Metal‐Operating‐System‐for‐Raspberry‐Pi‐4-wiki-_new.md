@@ -40,7 +40,7 @@ Integration and testing of the complete system.
 
 [-Framebuffer Setup](##Framebuffer-Setup)
 
-[-Breakout: Modular Design](##Breakout:Modular-Design)
+[-Breakout: Modular Design](##Breakout-Modular-Design)
 
 [-Bluetooth Integration](##Bluetooth-Integration)
 
