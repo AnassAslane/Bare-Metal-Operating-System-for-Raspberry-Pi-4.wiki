@@ -32,7 +32,7 @@ Integration and testing of the complete system.
 ## Table of Contents
 [1.Introduction](#Intoduction)
 
-[-Bootstrapping the OS](##Bootstrapping-the-OS)
+[-Bootstrapping the OS](#Bootstrapping-the-OS)
 
 [-Building the OS Image](##Building-the-OS-Image)
 
