@@ -45,6 +45,7 @@ Building a lightweight networking stack and web server.
 Integration and testing of the complete system.
 ## Table of Contents
 [1.Introduction](#Intoduction)
+
 [2.Hardware and Development Environment](#Hardware-and-Development-Environment)
 
 [3.Project Roadmap and Components](#Project-Roadmap-and-Components)
@@ -74,6 +75,7 @@ Integration and testing of the complete system.
 [-TCP/IP and Webserver](#TCP/IP-and-Webserver)
 
 [-Final Integration](#Final-Integration)
+
 [4.Conclusion](#Conclusion)
 
 ## Introduction
