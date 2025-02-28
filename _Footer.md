@@ -3,7 +3,7 @@ The system is organized into several well‑defined modules that together form a
 
 ## Use Case Diagram Description:
 The Use Case Diagram illustrates the interactions between external actors and the system’s key functionalities. The primary actor, the User, initiates interactions such as launching the breakout game, controlling multimedia functions (sound processing), and managing peripheral devices. In addition, a Network Client interacts with the system by accessing network communication and web server services, while a Bluetooth Device pairs with the system through the Bluetooth Pairing use case. Supporting these external interactions are core system functions like Bootstrapping—which encapsulates critical initialization steps including UART Initialization, Framebuffer Management, and Interrupt Handling—and specialized use cases for Network Communication (that further include SPI/Ethernet operations and the TCP/IP Stack) as well as Sound Processing. Administrative roles such as the System Administrator and Network Administrator (if applicable) are also modeled, interacting with use cases like System Configuration, System Update, and Network Monitoring. By grouping these use cases under logical packages (for instance, “User Interaction” or “Network Management”), the diagram provides a high‑level view of how the system responds to external requests while ensuring that the underlying processes are properly initiated and maintained.
-![image](https://github.com/user-attachments/assets/d11ae2e0-9e9c-43dd-b7d6-bda947823060)
-![image](https://github.com/user-attachments/assets/e3815f6c-0b50-4ec6-b141-2ad726dc5108)
+![image](https://github.com/user-attachments/assets/27bb18d5-ffb3-4de3-9bd1-4bebddc10284)
+![image](https://github.com/user-attachments/assets/2a1353ee-eaac-453e-9c6b-ba2d73eecea6)
 ![image](https://github.com/user-attachments/assets/cad46791-a721-4859-aa47-6f66adc91ca4)
 
