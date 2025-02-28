@@ -29,8 +29,6 @@ Handling hardware interrupts efficiently.
 Building a lightweight networking stack and web server.
 ### Final:
 Integration and testing of the complete system.
-## Table of Contents
-
 ### SPI/Ethernet:
 Adding networking support via SPI-based Ethernet adapters.
 ### Multicore Breakout – Symmetric:
