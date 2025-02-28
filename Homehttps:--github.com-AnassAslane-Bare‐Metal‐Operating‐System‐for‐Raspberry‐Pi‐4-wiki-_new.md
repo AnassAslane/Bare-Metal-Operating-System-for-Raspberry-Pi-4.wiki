@@ -59,7 +59,8 @@ Integration and testing of the complete system.
 
 [-TCP/IP and Webserver](#TCP/IP-and-Webserver)
 
-[-Final Integration](#Final-Isupport to BLE devices.
+[-Final Integration](#Final-Isupport to BLE devices.)
+[4.Conclusion](#Conclusion)
 ### SPI/Ethernet:
 Adding networking support via SPI-based Ethernet adapters.
 ### Multicore Breakout – Symmetric:
