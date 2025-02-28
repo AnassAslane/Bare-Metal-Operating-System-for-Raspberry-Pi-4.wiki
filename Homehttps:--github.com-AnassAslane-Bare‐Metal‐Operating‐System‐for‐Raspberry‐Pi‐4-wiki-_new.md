@@ -29,18 +29,6 @@ Handling hardware interrupts efficiently.
 Building a lightweight networking stack and web server.
 ### Final:
 Integration and testing of the complete system.
-### SPI/Ethernet:
-Adding networking support via SPI-based Ethernet adapters.
-### Multicore Breakout – Symmetric:
-Implementing symmetric multiprocessing across the Pi’s cores.
-### Multiprocessing: 
-Expanding scheduling and context switching for parallel tasks.
-### Interrupts:
-Handling hardware interrupts efficiently.
-### TCP/IP/Webserver: 
-Building a lightweight networking stack and web server.
-### Final:
-Integration and testing of the complete system.
 ## Table of Contents
 [1.Introduction](#Intoduction)
 
