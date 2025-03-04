@@ -144,11 +144,11 @@ The framebuffer provides a memory buffer that represents the screen’s pixels. 
 </pre>
 ### Breakout: Modular Design
 #### Purpose:
-As the OS grows in complexity, break out individual features into modular components. This separation of concerns makes testing and debugging easier.
+Implementing a Breakout game in your bare-metal OS demonstrates graphics rendering, input handling, and real-time processing. It serves as a testbed for multitasking, performance optimization, and hardware interaction, showcasing your OS’s capabilities beyond basic functionality.
 #### Key Strategies:
-   1) Divide code into separate modules (e.g., device drivers, kernel services).
-   2) Use clear interfaces to allow modules to communicate without tight coupling.
-   3) Establish a robust build system that can recompile individual modules.
+   1) Framebuffer Graphics – Directly render game objects to the screen.
+   2) Input Handling – Process GPIO, USB, or UART inputs for paddle movement.
+   3) Multitasking – Separate rendering, input, and logic for better performance.
 ### Bluetooth Integration
 #### Purpose:
 Add support for classic Bluetooth to allow the OS to communicate with Bluetooth-enabled devices.
