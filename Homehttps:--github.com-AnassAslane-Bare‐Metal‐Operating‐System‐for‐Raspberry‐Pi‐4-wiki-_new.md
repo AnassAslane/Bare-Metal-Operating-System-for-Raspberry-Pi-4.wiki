@@ -9,8 +9,8 @@ Setting up a cross-compilation toolchain and compiling your OS.
 Serial communication for debugging.
 ### Framebuffer:
  Initializing the video hardware to display output.
-### Breakout:
-Modularizing the project as features “break out” into separate components.
+### Breakout Game:
+This section implements a Breakout game to showcase the OS’s graphics rendering, input handling, and real-time processing capabilities.
 ### Bluetooth:
 Enabling basic Bluetooth communication.
 ### Sound:
@@ -44,7 +44,7 @@ Integration and testing of the complete system.
 
 [-Framebuffer Setup](#Framebuffer-Setup)
 
-[-Breakout: Modular Design](#Breakout-Modular-Design)
+[-Breakout Game](#Breakout-Game)
 
 [-Bluetooth Integration](#Bluetooth-Integration)
 
@@ -142,7 +142,7 @@ The framebuffer provides a memory buffer that represents the screen’s pixels. 
 |  │   │   │   │        |
 +-----------------------+
 </pre>
-### Breakout: Modular Design
+### Breakout Game
 #### Purpose:
 Implementing a Breakout game in your bare-metal OS demonstrates graphics rendering, input handling, and real-time processing. It serves as a testbed for multitasking, performance optimization, and hardware interaction, showcasing your OS’s capabilities beyond basic functionality.
 #### Key Strategies:
