@@ -291,4 +291,4 @@ Combine all the modules into a single cohesive operating system and perform comp
 </pre>
 ### Conclusion
 Building a bare metal operating system for the Raspberry Pi 4 is a challenging but highly rewarding project. By starting with bootstrapping and fundamental hardware communication (UART), then gradually adding graphical output (framebuffer), connectivity (Bluetooth, SPI/Ethernet), and multitasking features (multiprocessing, interrupts), you gain deep insights into how operating systems function from the ground up. The final TCP/IP stack and web server tie everything together, demonstrating that even a bare metal OS can provide modern network services.
-Check the project [here](https://github.com/users/AnassAslane/projects/3)
+[Check the project here](https://github.com/users/AnassAslane/projects/3)
