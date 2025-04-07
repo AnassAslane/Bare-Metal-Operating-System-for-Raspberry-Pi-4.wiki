@@ -64,11 +64,9 @@ Integration and testing of the complete system.
 
 [-TCP/IP and Webserver](#TCP/IP-and-Webserver)
 
+[-Power Management](#Power-Management)
 
-[-Power Management](#Power Management)
-
-
-[-Memory Management](#Memory Management)
+[-Memory Management](#Memory-Management)
 
 [-Final Integration](#Final-Integration)
 
@@ -264,7 +262,7 @@ UART0 and SPI0 are disabled by writing to their respective control registers, re
 This approach balances simplicity and efficiency, allowing basic runtime power control in a bare-metal system without relying on a full-featured OS.
 ### Memory Managment
 This memory management module implements a simple dynamic memory allocator for bare-metal environments using a custom heap allocator.
-Key Features:
+#### Key Features:
     1)Heap Initialization: A fixed-size heap (e.g., 1MB) is set up at system start using a statically allocated buffer. The entire heap is initially one large free block.
     2)Allocation (kmalloc): Finds a free block of suitable size, optionally splits it to minimize waste, and returns a pointer to usable memory.
     3)Freeing (kfree): Marks the block as free and merges adjacent free blocks to reduce fragmentation.
