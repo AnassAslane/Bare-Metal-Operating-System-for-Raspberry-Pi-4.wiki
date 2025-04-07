@@ -27,6 +27,10 @@ Expanding scheduling and context switching for parallel tasks.
 Handling hardware interrupts efficiently.
 ### TCP/IP/Webserver: 
 Building a lightweight networking stack and web server.
+### Power Management: 
+This module provides basic power management functionalities for Raspberry Pi 4 using direct MMIO and the mailbox interface.
+### Power Management: 
+This memory management module implements a simple dynamic memory allocator for bare-metal environments using a custom heap allocator.
 ### Final:
 Integration and testing of the complete system.
 ## Table of Contents
@@ -59,6 +63,12 @@ Integration and testing of the complete system.
 [-Interrupt Handling](#Interrupt-Handling)
 
 [-TCP/IP and Webserver](#TCP/IP-and-Webserver)
+
+
+[-Power Management](#Power Management)
+
+
+[-Memory Management](#Memory Management)
 
 [-Final Integration](#Final-Integration)
 
@@ -240,6 +250,28 @@ Implement a minimal TCP/IP stack and web server to demonstrate network communica
          ▼
 [Network (LAN/Internet)]
 </pre>
+### Power Management
+This module provides basic power management functionalities for Raspberry Pi 4 using direct MMIO and the mailbox interface.
+#### Key Features: 
+##### CPU Frequency Scaling:
+      1)Uses the mailbox property interface to set the ARM CPU clock frequency.
+      2)Constructs and sends a message to the GPU firmware to adjust clock rate (e.g., reduce to 600 MHz for power saving).
+##### Peripheral Power Down:
+UART0 and SPI0 are disabled by writing to their respective control registers, reducing idle power draw.
+##### Low-Power Idle Mode:
+       1)Implements enter_low_power_mode() using the ARM WFI instruction.
+       2)This halts the CPU until the next interrupt, significantly reducing power while idle.
+This approach balances simplicity and efficiency, allowing basic runtime power control in a bare-metal system without relying on a full-featured OS.
+### Memory Managment
+This memory management module implements a simple dynamic memory allocator for bare-metal environments using a custom heap allocator.
+Key Features:
+    1)Heap Initialization: A fixed-size heap (e.g., 1MB) is set up at system start using a statically allocated buffer. The entire heap is initially one large free block.
+    2)Allocation (kmalloc): Finds a free block of suitable size, optionally splits it to minimize waste, and returns a pointer to usable memory.
+    3)Freeing (kfree): Marks the block as free and merges adjacent free blocks to reduce fragmentation.
+    4)Reallocation (krealloc): Resizes allocated memory, possibly by allocating a new block, copying contents, and freeing the old block.
+    5)Fragmentation Management: Blocks are merged when freed to keep memory usage efficient.
+    6)Debug Support: Includes a print_heap_status() function stub for monitoring the heap (e.g., via UART or framebuffer).
+This is a lightweight and educational allocator useful for small-scale or kernel-level memory needs where MMU/virtual memory isn't yet enabled.
 ### Final Integration
 #### Purpose:
 Combine all the modules into a single cohesive operating system and perform comprehensive testing.
