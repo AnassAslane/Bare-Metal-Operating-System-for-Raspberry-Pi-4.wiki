@@ -95,7 +95,7 @@ Bootstrapping is the process of initializing the hardware and setting up the env
     2)Set up the initial stack and program counter.
     3)Load the main OS image from the micro-SD card into memory.
 #### Diagram: Boot Process Flow
-``` mermaid
+<pre>
 [Power On]
     │
     ▼
@@ -106,7 +106,7 @@ Bootstrapping is the process of initializing the hardware and setting up the env
     │
     ▼
 [Jump to OS Main]
-```
+</pre>
 ### Building the OS Image
 #### Purpose:
 Compile and link your code to create a binary image that the Raspberry Pi can execute.
